@@ -10,12 +10,11 @@ Desenvolvedor de sistemas focado em **automação, IA aplicada e produtos digita
 
 ## Projetos em destaque
 
-- **[manhwa-tradutor](https://github.com/maiko-douglas/manhwa-tradutor)** — tradutor desktop de manhwa/webtoon para PT-BR, com OCR e tradução local (offline, sem chave de API).
 - **[maiko-douglas.github.io](https://github.com/maiko-douglas/maiko-douglas.github.io)** — portfólio e presença web.
 
 ## Tecnologias
 
-Java · Node.js · TypeScript · Python · OCR · IA aplicada · Automação
+Java · Node.js · TypeScript · Python · IA aplicada · Automação
 
 ---
 
